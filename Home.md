@@ -4,7 +4,7 @@
 ### an atypical human 
 ### allergy to reality
 ### graduated from CU & UCL 
-### can do python, Javascript, HTML5, R and sth. useless 
+### can do python, Javascript, HTML5, R, C++ and sth. useless 
 ### can speak Cantonese, Mandarin, English, Japanese 
 
 ### -
