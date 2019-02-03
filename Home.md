@@ -1,5 +1,6 @@
-# All About Kris Wong 
+# All About Kris 
 
+### Kris Wong
 ### a human being 
 ### an atypical human 
 ### allergy to reality
