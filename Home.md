@@ -1,6 +1,2 @@
-Welcome to the Kris wiki!
+# All About Kris Wong 
 
-CV here. 
-
-
-Graduate school: CU, UCL
