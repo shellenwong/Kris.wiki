@@ -1,2 +1,13 @@
 # All About Kris Wong 
 
+a human being 
+an atypical human 
+allergy to reality
+graduated from CU & UCL 
+can do python, Javascript, HTML5, R and sth. useless 
+can speak Cantonese, Mandarin, English, Japanese 
+
+
+
+a paranoid
+a stupid lazy pig
