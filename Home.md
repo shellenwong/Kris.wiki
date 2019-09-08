@@ -1,11 +1,11 @@
 # All About Kris 
 
 ### Kris Wong
-### a human being 
+### a nature born human
 ### an atypical human 
 ### allergy to reality
 ### graduated from CU & UCL 
-### can do python, Javascript, HTML5, R, C++ and sth. useless 
+### can do python, Javascript, HTML5, R, C++, C# and sth. useless 
 ### can speak Cantonese, Mandarin, English, Japanese 
 
 ### -
